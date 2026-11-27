@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Bella Itália - Restaurante brasileiro. Sabores especiais, ingredientes selecionados e uma experiência inesquecível.">
+
+    <title>Bella Itália | Restaurante</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header" id="topo">
+
+        <a href="#inicio" class="logo">
+            BELLA <span>ITÁLIA</span>
+            <small>RESTAURANTE</small>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="cart-button" id="openCart">
+            🛒 <span>Meu pedido</span>
+            <strong id="cartCount">0</strong>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">SABOR, TRADIÇÃO E QUALIDADE</span>
+
+                <h1>
+                    Uma experiência<br>
+                    <span>inesquecível.</span>
+                </h1>
+
+                <p>
+                    Descubra o prazer da boa gastronomia,
+                    com pratos preparados com carinho
+                    e ingredientes selecionados.
+                </p>
+
+                <a href="#cardapio" class="btn btn-gold">
+                    CONHEÇA NOSSO CARDÁPIO
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>GASTRONOMIA BRASILEIRA</span>
+                <span>DESDE 2026</span>
+            </div>
+
+        </section>
+
+        <!-- DIFERENCIAIS -->
+        <section class="features">
+
+            <div class="feature">
+                <span>✦</span>
+                <h3>Ingredientes frescos</h3>
+                <p>Qualidade em cada detalhe.</p>
+            </div>
+
+            <div class="feature">
+                <span>♨</span>
+                <h3>Feito com carinho</h3>
+                <p>Pratos preparados na hora.</p>
+            </div>
+
+            <div class="feature">
+                <span>★</span>
+                <h3>Experiência especial</h3>
+                <p>Um ambiente para aproveitar.</p>
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about section" id="sobre">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900"
+                    alt="Prato preparado com ingredientes frescos"
+                >
+                <div class="image-label">
+                    <span>O SABOR QUE</span>
+                    <strong>ENCANTA</strong>
+                </div>
+            </div>
+
+            <div class="about-content">
+
+                <span class="eyebrow">NOSSA HISTÓRIA</span>
+
+                <h2>
+                    Mais que uma refeição,
+                    <span>uma experiência.</span>
+                </h2>
+
+                <p>
+                    O Bella Itália nasceu da paixão pela boa comida
+                    e pelo prazer de reunir pessoas ao redor da mesa.
+                </p>
+
+                <p>
+                    Nossa proposta é oferecer uma experiência
+                    gastronômica especial, valorizando os sabores
+                    da culinária brasileira, com qualidade,
+                    tradição e dedicação.
+                </p>
+
+                <a href="#cardapio" class="text-link">
+                    DESCUBRA NOSSO CARDÁPIO →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CARDÁPIO -->
+        <section class="menu-section section" id="cardapio">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">SABORES ESPECIAIS</span>
+
+                <h2>Nosso <span>Cardápio</span></h2>
+
+                <p>
+                    Escolha seu prato favorito e aproveite
+                    o melhor da nossa cozinha.
+                </p>
+
+            </div>
+
+            <div class="filters" id="filters">
+
+                <button class="filter active" data-category="Todos">
+                    Todos
+                </button>
+
+                <button class="filter" data-category="Pratos principais">
+                    Pratos principais
+                </button>
+
+                <button class="filter" data-category="Massas">
+                    Massas
+                </button>
+
+                <button class="filter" data-category="Sobremesas">
+                    Sobremesas
+                </button>
+
+                <button class="filter" data-category="Bebidas">
+                    Bebidas
+                </button>
+
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Os produtos serão inseridos pelo JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- DESTAQUE -->
+        <section class="highlight">
+
+            <div class="highlight-content">
+
+                <span class="eyebrow">UM CONVITE ESPECIAL</span>
+
+                <h2>
+                    O melhor sabor<br>
+                    está à sua espera.
+                </h2>
+
+                <p>
+                    Reúna quem você gosta e venha
+                    viver uma experiência especial.
+                </p>
+
+                <a href="#contato" class="btn btn-gold">
+                    FALE CONOSCO
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact section" id="contato">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">ESTAMOS ESPERANDO VOCÊ</span>
+
+                <h2>Entre em <span>contato</span></h2>
+
+                <p>
+                    Será um prazer receber você no Bella Itália.
+                </p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+                    <span>📍</span>
+                    <h3>Endereço</h3>
+                    <p>Rua Exemplo, 100 - Centro</p>
+                    <small>Praia Grande - SP</small>
+                </div>
+
+                <div class="contact-card">
+                    <span>🕒</span>
+                    <h3>Funcionamento</h3>
+                    <p>Terça a Domingo</p>
+                    <small>11h às 23h</small>
+                </div>
+
+                <div class="contact-card">
+                    <span>📱</span>
+                    <h3>WhatsApp</h3>
+                    <p>(13) 99999-9999</p>
+                    <small>Faça seu pedido</small>
+                </div>
+
+            </div>
+
+            <a
+                href="https://wa.me/5513999999999"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold contact-button"
+            >
+                CONVERSAR PELO WHATSAPP
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <a href="#inicio" class="logo">
+            BELLA <span>ITÁLIA</span>
+            <small>RESTAURANTE</small>
+        </a>
+
+        <p>
+            Sabor, tradição e momentos especiais.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 Bella Itália. Todos os direitos reservados.
+        </small>
+
+        <small class="disclaimer">
+            Projeto demonstrativo desenvolvido para fins educacionais.
+        </small>
+
+    </footer>
+
+    <!-- CARRINHO DE PEDIDOS -->
+    <div class="cart-overlay" id="cartOverlay">
+
+        <div class="cart-panel">
+
+            <div class="cart-header">
+                <h2>Meu pedido</h2>
+                <button id="closeCart" aria-label="Fechar carrinho">✕</button>
+            </div>
+
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">
+                    Seu carrinho está vazio.
+                </p>
+            </div>
+
+            <div class="cart-footer">
+
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <strong id="cartTotal">R$ 0,00</strong>
+                </div>
+
+                <button class="btn btn-gold checkout" id="checkout">
+                    FINALIZAR PELO WHATSAPP
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./script.js" defer></script>
+
+</body>
+</html>
